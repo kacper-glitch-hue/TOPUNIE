@@ -1,0 +1,9 @@
+name: MolwTopki
+version: 1.0.0
+main: pl.molw.topki.TopkiPlugin
+api-version: '1.21'
+depend: [FancyHolograms, PlaceholderAPI]
+commands:
+  topka:
+    description: Topki na hologramach
+    permission: kod.admin

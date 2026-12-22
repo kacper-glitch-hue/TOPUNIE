@@ -1,0 +1,13 @@
+odswiezanie-sekundy: 60
+placeholdery:
+  kasa: "%mist_money%"
+  ranking: "%molwklany_ranking%"
+  klantag: "%molwklany_tag%"
+  klanranking: "%molwklany_clan_ranking%"
+tytuly:
+  kasa: "&6&lTOPKA KASY"
+  kille: "&c&lTOPKA ZABÓJSTW"
+  zgony: "&7&lTOPKA ŚMIERCI"
+  czas: "&d&lTOPKA CZASU GRY"
+  ranking: "&b&lTOPKA RANKINGU"
+  klany: "&5&lTOPKA KLANÓW"
